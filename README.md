@@ -4,7 +4,7 @@
 
 [Website](https://deskline.dev) - [Docs](https://deskline.dev/docs) - [API reference](api.md)
 
-Deskline gives your application live access to n8n, a automation
+Deskline gives your application live access to n8n, an automation
 service, through one API. Records are read and written against the
 connected n8n account as it changes. There is no synced copy and
 no cache layer between you and n8n: a list call returns what the
